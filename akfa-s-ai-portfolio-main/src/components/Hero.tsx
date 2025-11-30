@@ -68,7 +68,7 @@ const Hero = () => {
             <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
               <Github className="w-6 h-6" />
             </a>
-            <a href="https://www.linkedin.com/in/aakifa-zameer-55143b354/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+            <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
               <Linkedin className="w-6 h-6" />
             </a>
             <a href="#contact" className="text-muted-foreground hover:text-primary transition-colors">
