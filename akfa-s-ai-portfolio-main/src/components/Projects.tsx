@@ -16,9 +16,9 @@ const projects = [
     title: "Android Weather App",
     description: "Functional Kotlin weather app fetching real-time data from OpenWeather API. Shows humidity, temperature, wind speed, and custom 'Outdoor Friendliness Score' algorithm.",
     tools: ["Kotlin", "Cursor AI", "Weather API"],
-    image: "/placeholder.svg",
-    demoUrl: "#",
-    codeUrl: "#",
+    image: "/weather.jpeg",
+    demoUrl: "https://drive.google.com/file/d/1dSLFdKuRz-gjHAtfkgUUvIJVfyLIbq6-/view?usp=sharing",
+    codeUrl: "https://github.com/akfazameer/weather",
   },
   {
     id: 3,
@@ -27,7 +27,7 @@ const projects = [
     tools: ["React", "Cursor AI", "JavaScript", "Canvas"],
     image: "/flappy.png",
     demoUrl: "http://localhost:3000/",
-    codeUrl: "#",
+    codeUrl: "https://github.com/akfazameer/flappy",
   },
   {
     id: 4,
@@ -45,7 +45,7 @@ const projects = [
     tools: ["n8n", "Pexels API", "Google Sheets", "Google Drive"],
     image: "/pexels.png",
     demoUrl: "https://akfazameer.app.n8n.cloud/workflow/vP3XDKSy4lpflYtH",
-    codeUrl: "#",
+    codeUrl: "https://github.com/akfazameer/fitness-app",
   },
   {
     id: 6,
@@ -54,7 +54,7 @@ const projects = [
     tools: ["n8n", "Google Calendar API", "Sheets API"],
     image: "/appointment.png",
     demoUrl: "https://akfazameer.app.n8n.cloud/workflow/YaHKu5mx1vPBxNBP",
-    codeUrl: "#",
+    codeUrl: "https://github.com/akfazameer/fitness-app",
   },
   {
     id: 7,
@@ -63,7 +63,7 @@ const projects = [
     tools: ["n8n", "API", "Alerts"],
     image: "/aqi.png",
     demoUrl: "https://akifa.app.n8n.cloud/workflow/2at6wSYTWeppLrba",
-    codeUrl: "#",
+    codeUrl: "https://github.com/akfazameer/fitness-app",
   },
   {
     id: 8,
@@ -72,16 +72,16 @@ const projects = [
     tools: ["Make.com", "Google Slides", "Google Sheets"],
     image: "/certificate.png",
     demoUrl: "https://eu1.make.com/527407/scenarios/3725575/edit",
-    codeUrl: "#",
+    codeUrl: "https://github.com/akfazameer/fitness-app",
   },
   {
     id: 9,
     title: "Brand-Supplier Research Automation",
     description: "Queries brand name, uses Epify Actors for Google Search and supplier extraction, saves data to Google Sheets, and sends automated emails to contacts.",
     tools: ["Make.com", "Epify Actors", "Google Sheets", "Email API"],
-    image: "/brand.png",
+    image: "/research.png",
     demoUrl: "https://eu1.make.com/527407/scenarios/3745998/edit",
-    codeUrl: "#",
+    codeUrl: "https://github.com/akfazameer/fitness-app",
   },
 ];
 
